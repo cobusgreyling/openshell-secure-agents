@@ -1,5 +1,7 @@
 # OpenShell Secure Agents
 
+![OpenShell Secure Agents](header.jpg)
+
 Blog post and interactive demo exploring NVIDIA OpenShell — the open-source runtime that enforces security policies on autonomous AI agents at the infrastructure level.
 
 ## Blog
